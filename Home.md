@@ -1,0 +1,20 @@
+# Football_players_trasfer_value wiki
+
+_“I don’t think it’s possible (to use an algorithm) because you have so many variables that you have to keep in mind,” Christian Schwarz, Transfermarkt’s coordinator of market values, tells The Athletic. “[England](https://theathletic.com/football/team/england/) is a very good case to talk about because everybody in the world knows that Premier League clubs have so much more money than other clubs, so in general, we say Premier League clubs very often pay above market value."_
+
+
+## Stats considered for the model: 
+* Position (Pos)
+* Age (Age)
+
+***
+
+* Minutes played (Min)
+* Goals scored or allowed (Gls)
+* Assists (Ast)
+* Penalty goals (PK)
+* Yellow Cards (CrdY)
+* Red Cards (CrdR)
+
+***
+
