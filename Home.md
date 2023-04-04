@@ -25,4 +25,4 @@ Per 90 minutes statistics
 
 Binary variables 
 * Is buying team is English?
-* 
+* Is player is left footed?
