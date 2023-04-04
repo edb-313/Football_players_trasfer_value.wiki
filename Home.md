@@ -4,7 +4,7 @@ _“I don’t think it’s possible (to use an algorithm) because you have so ma
 
 ***
 
-## **Stats considered for the model: **
+# Stats considered for the model:
 
 General statistics
 * Position (Pos)
